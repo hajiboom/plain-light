@@ -206,15 +206,15 @@
         "editor.debugger_active_line.background": "#d8bd5526",
         "syntax": {
           "comment": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "comment.doc": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "comment.documentation": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "comment.todo": {
@@ -371,7 +371,7 @@
             "color": "#d8bd55"
           },
           "tag.delimiter": {
-            "color": "#8c8c8c"
+            "color": "#c6c6c6"
           },
           "tag.attribute": {
             "color": "#5cb0bc",
@@ -426,7 +426,7 @@
             "color": "#d8bd55"
           },
           "emphasis": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "emphasis.strong": {
@@ -455,7 +455,7 @@
             "color": "#7fb757"
           },
           "hint": {
-            "color": "#8c8c8c",
+            "color": "#6f6f6f",
             "font_style": "italic"
           },
           "predictive": {
@@ -486,11 +486,11 @@
             "font_weight": 700
           },
           "markup.italic": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "markup.quote": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "markup.code": {
@@ -710,15 +710,15 @@
         "editor.debugger_active_line.background": "#d8bd5526",
         "syntax": {
           "comment": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "comment.doc": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "comment.documentation": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "comment.todo": {
@@ -875,7 +875,7 @@
             "color": "#d8bd55"
           },
           "tag.delimiter": {
-            "color": "#8c8c8c"
+            "color": "#c6c6c6"
           },
           "tag.attribute": {
             "color": "#5cb0bc",
@@ -930,7 +930,7 @@
             "color": "#d8bd55"
           },
           "emphasis": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "emphasis.strong": {
@@ -959,7 +959,7 @@
             "color": "#7fb757"
           },
           "hint": {
-            "color": "#8c8c8c",
+            "color": "#6f6f6f",
             "font_style": "italic"
           },
           "predictive": {
@@ -990,11 +990,11 @@
             "font_weight": 700
           },
           "markup.italic": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "markup.quote": {
-            "color": "#7893a5",
+            "color": "#8d8266",
             "font_style": "italic"
           },
           "markup.code": {
@@ -1213,15 +1213,15 @@
         "editor.debugger_active_line.background": "#97640426",
         "syntax": {
           "comment": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "comment.doc": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "comment.documentation": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "comment.todo": {
@@ -1378,7 +1378,7 @@
             "color": "#7a5c00"
           },
           "tag.delimiter": {
-            "color": "#9e9e9e"
+            "color": "#1a1a1a"
           },
           "tag.attribute": {
             "color": "#0b6a78",
@@ -1433,7 +1433,7 @@
             "color": "#7a5c00"
           },
           "emphasis": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "emphasis.strong": {
@@ -1450,7 +1450,7 @@
             "color": "#8c3a1e"
           },
           "primary": {
-            "color": "#6b6252"
+            "color": "#1a1a1a"
           },
           "variant": {
             "color": "#b31d28"
@@ -1493,11 +1493,11 @@
             "font_weight": 700
           },
           "markup.italic": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "markup.quote": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "markup.code": {
@@ -1717,15 +1717,15 @@
         "editor.debugger_active_line.background": "#97640426",
         "syntax": {
           "comment": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "comment.doc": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "comment.documentation": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "comment.todo": {
@@ -1882,7 +1882,7 @@
             "color": "#7a5c00"
           },
           "tag.delimiter": {
-            "color": "#9e9e9e"
+            "color": "#1a1a1a"
           },
           "tag.attribute": {
             "color": "#0b6a78",
@@ -1937,7 +1937,7 @@
             "color": "#7a5c00"
           },
           "emphasis": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "emphasis.strong": {
@@ -1954,7 +1954,7 @@
             "color": "#8c3a1e"
           },
           "primary": {
-            "color": "#6b6252"
+            "color": "#1a1a1a"
           },
           "variant": {
             "color": "#b31d28"
@@ -1997,11 +1997,11 @@
             "font_weight": 700
           },
           "markup.italic": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "markup.quote": {
-            "color": "#4b6577",
+            "color": "#6b655a",
             "font_style": "italic"
           },
           "markup.code": {

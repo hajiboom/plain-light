@@ -135,7 +135,7 @@
       }
     },
     "syntax": {
-      "comment": "#7893a5",
+      "comment": "#8d8266",
       "keyword": "#d8bd55",
       "function": "#5cb0bc",
       "variable": "#c6c6c6",
@@ -151,8 +151,8 @@
       "link": "#5cb0bc",
       "linkText": "#5cb0bc",
       "code": "#d47784",
-      "blockQuote": "#7893a5",
-      "emphasis": "#7893a5",
+      "blockQuote": "#8d8266",
+      "emphasis": "#8d8266",
       "strong": "#c6c6c6",
       "horizontalRule": "#6b6b6b",
       "listItem": "#d8bd55",
@@ -342,7 +342,7 @@
       }
     },
     "syntax": {
-      "comment": "#4b6577",
+      "comment": "#6b655a",
       "keyword": "#7a5c00",
       "function": "#0b6a78",
       "variable": "#1a1a1a",
@@ -358,8 +358,8 @@
       "link": "#0b6a78",
       "linkText": "#0b6a78",
       "code": "#a3212b",
-      "blockQuote": "#4b6577",
-      "emphasis": "#4b6577",
+      "blockQuote": "#6b655a",
+      "emphasis": "#6b655a",
       "strong": "#1a1a1a",
       "horizontalRule": "#9e9e9e",
       "listItem": "#7a5c00",
@@ -549,7 +549,7 @@
       }
     },
     "syntax": {
-      "comment": "#7893a5",
+      "comment": "#8d8266",
       "keyword": "#d8bd55",
       "function": "#5cb0bc",
       "variable": "#c6c6c6",
@@ -565,8 +565,8 @@
       "link": "#5cb0bc",
       "linkText": "#5cb0bc",
       "code": "#d47784",
-      "blockQuote": "#7893a5",
-      "emphasis": "#7893a5",
+      "blockQuote": "#8d8266",
+      "emphasis": "#8d8266",
       "strong": "#c6c6c6",
       "horizontalRule": "#6b6b6b",
       "listItem": "#d8bd55",

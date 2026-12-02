@@ -4,6 +4,15 @@ All notable changes to the "julia" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.2.7] - 2026-11-16
+### 注释改用无彩色暖灰，与代码彻底分开
+- 问题：注释原本是 vim 蓝的降饱和版（浅 `#4b6577` / 暗 `#7893a5`），而函数/属性/键名占着青蓝族（`#0b6a78` / `#5cb0bc`），两者色相只差十几度、亮度几乎相同——按 CIE76 计算 ΔE 仅 15.0（浅）/ 18.7（暗），代码量大且注释混排时确实难分辨
+- 方案：注释改为无彩色暖灰，浅色 `#6b655a`（5.30:1，与最接近的语法色 ΔE 23）、暗色 `#8d8266`（4.67:1，ΔE 17）。语法色全部有彩度，唯二的无彩色是正文与注释，靠明度阶梯区分；斜体保留作为第二信号
+- 连带清理：`tag.delimiter`（`<` `>`）原本也是无彩色灰，会与注释在同明度上撞车，并入正文色；浅色 `primary` 的暖灰 `#6b6252` 与注释灰近乎同色，并入正文色；暗色 `hint` 由 `#8c8c8c` 降到 `#6f6f6f`，与注释拉开明度差
+- 文档注释、Markdown 引用与强调跟随注释色
+- 同步重新生成 Zed（4 套）、OpenCode、Codex CLI、Claude Code 与 Pi 主题
+- bump: package.json 1.2.7、zed-extension 0.2.7
+
 ## [1.2.6] - 2026-11-16
 ### 暗色代码配色：同步为 vim 语义映射
 - 浅色换成 vim 语义后，暗色仍走 Gruber 的字符串绿 / 数字橙 / 函数蓝灰，两套主题的语义对不上。本轮把暗色的语义也换成 vim，同时保留 Gruber 的炭黑底与藏蓝标题栏

@@ -19,7 +19,7 @@
   <dict>
     <key>scope</key><string>comment, punctuation.definition.comment</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#4b6577</string>
+      <key>foreground</key><string>#6b655a</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
@@ -88,14 +88,14 @@
   <dict>
     <key>scope</key><string>markup.italic</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#4b6577</string>
+      <key>foreground</key><string>#6b655a</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.quote</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#4b6577</string>
+      <key>foreground</key><string>#6b655a</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>

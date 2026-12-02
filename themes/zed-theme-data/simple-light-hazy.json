@@ -201,15 +201,15 @@
 
         // ============================================================
         // 语法高亮：Linux vim 默认配色的暖白特调版
-        //   语义映射同 vim —— 注释蓝 / 关键字橄榄 / 字符串红 /
+        //   语义映射同 vim —— 关键字橄榄 / 字符串红 /
         //   类型绿 / 函数青 / 预处理洋红（此处换成铁锈红，不引入紫色）；
         //   所有颜色按暖白底重新定亮度与饱和度，全部 ≥4.5:1。
         //   数字 / 常量 / 变量 / 运算符保持正文深灰，不着色。
         // ============================================================
         "syntax": {
-          "comment": { "color": "#4b6577", "font_style": "italic" },
-          "comment.doc": { "color": "#4b6577", "font_style": "italic" },
-          "comment.documentation": { "color": "#4b6577", "font_style": "italic" },
+          "comment": { "color": "#6b655a", "font_style": "italic" },
+          "comment.doc": { "color": "#6b655a", "font_style": "italic" },
+          "comment.documentation": { "color": "#6b655a", "font_style": "italic" },
           "comment.todo": { "color": "#976404", "font_style": "italic" },
           "comment.error": { "color": "#b31d28", "font_style": "italic" },
           "keyword": { "color": "#7a5c00" },
@@ -258,7 +258,7 @@
           "punctuation.list_marker": { "color": "#7a5c00" },
           "punctuation.special": { "color": "#1a1a1a" },
           "tag": { "color": "#7a5c00" },
-          "tag.delimiter": { "color": "#9e9e9e" },
+          "tag.delimiter": { "color": "#1a1a1a" },
           "tag.attribute": { "color": "#0b6a78", "font_style": "italic" },
           "tag.doctype": { "color": "#8c3a1e" },
           "parameter": { "color": "#1a1a1a" },
@@ -275,12 +275,12 @@
           "title.document": { "color": "#7a5c00" },
           "title.introduction": { "color": "#7a5c00" },
           "title.longform": { "color": "#7a5c00" },
-          "emphasis": { "color": "#4b6577", "font_style": "italic" },
+          "emphasis": { "color": "#6b655a", "font_style": "italic" },
           "emphasis.strong": { "color": "#1a1a1a", "font_weight": 700 },
           "embedded": { "color": "#a3212b" },
           "entity": { "color": "#0b6a78" },
           "preproc": { "color": "#8c3a1e" },
-          "primary": { "color": "#6b6252" },
+          "primary": { "color": "#1a1a1a" },
           "variant": { "color": "#b31d28" },
           "diff.minus": { "color": "#b31d28" },
           "diff.plus": { "color": "#1a7f37" },
@@ -293,8 +293,8 @@
           "spellcheck.file": { "color": "#1a1a1a" },
           "markup.heading": { "color": "#7a5c00", "font_weight": 700 },
           "markup.bold": { "color": "#1a1a1a", "font_weight": 700 },
-          "markup.italic": { "color": "#4b6577", "font_style": "italic" },
-          "markup.quote": { "color": "#4b6577", "font_style": "italic" },
+          "markup.italic": { "color": "#6b655a", "font_style": "italic" },
+          "markup.quote": { "color": "#6b655a", "font_style": "italic" },
           "markup.code": { "color": "#a3212b" },
           "markup.link": { "color": "#0b6a78", "font_style": "underline" },
           "markup.list": { "color": "#7a5c00" }
