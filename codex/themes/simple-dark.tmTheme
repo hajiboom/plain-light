@@ -19,7 +19,7 @@
   <dict>
     <key>scope</key><string>comment, punctuation.definition.comment</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#8d8266</string>
+      <key>foreground</key><string>#9b9078</string>
     </dict>
   </dict>
   <dict>
@@ -87,14 +87,14 @@
   <dict>
     <key>scope</key><string>markup.italic</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#8d8266</string>
+      <key>foreground</key><string>#9b9078</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.quote</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#8d8266</string>
+      <key>foreground</key><string>#9b9078</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
@@ -127,14 +127,14 @@
     <key>scope</key><string>markup.inserted, diff.inserted</string>
     <key>settings</key><dict>
       <key>foreground</key><string>#7fb757</string>
-      <key>background</key><string>#1e2a1a</string>
+      <key>background</key><string>#212b1f</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.deleted, diff.deleted</string>
     <key>settings</key><dict>
       <key>foreground</key><string>#e35d64</string>
-      <key>background</key><string>#2b1a1c</string>
+      <key>background</key><string>#2b1f1f</string>
     </dict>
   </dict>
   </array>

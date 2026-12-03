@@ -3,8 +3,8 @@
   "name": "simple-light",
   "appearance": "light",
   "vars": {
-    "bg": "#f5f5f5",
-    "surface": "#ededed",
+    "bg": "#f5f3ed",
+    "surface": "#efede6",
     "text": "#1a1a1a",
     "muted": "#6e6e6e",
     "dim": "#9e9e9e",
@@ -17,13 +17,13 @@
     "preproc": "#8c3a1e",
     "gold": "#976404",
     "red": "#b31d28",
-    "selection": "#cce4ff"
+    "selection": "#dce5da"
   },
   "colors": {
     "accent": "teal",
-    "border": "#d4d4d4",
+    "border": "#d8d5ca",
     "borderAccent": "teal",
-    "borderMuted": "#e6e6e6",
+    "borderMuted": "#e6e3da",
     "success": "type",
     "error": "red",
     "warning": "gold",
@@ -33,7 +33,7 @@
     "thinkingText": "muted",
     "selectedBg": "selection",
     "scrollbarTrack": "surface",
-    "scrollbarThumb": "#c0c0c0",
+    "scrollbarThumb": "#bdb7a7",
     "searchMatchBg": "#fde3a7",
     "searchMatchText": "text",
 
@@ -54,10 +54,10 @@
     "mdLinkUrl": "dim",
     "mdCode": "string",
     "mdCodeBlock": "string",
-    "mdCodeBlockBorder": "#d4d4d4",
+    "mdCodeBlockBorder": "#d8d5ca",
     "mdQuote": "comment",
     "mdQuoteBorder": "comment",
-    "mdHr": "#d4d4d4",
+    "mdHr": "#d8d5ca",
     "mdListBullet": "keyword",
 
     "toolDiffAdded": "type",
@@ -74,7 +74,7 @@
     "syntaxOperator": "text",
     "syntaxPunctuation": "text",
 
-    "thinkingOff": "#d4d4d4",
+    "thinkingOff": "#d8d5ca",
     "thinkingMinimal": "#c8d2d6",
     "thinkingLow": "#a3b6bd",
     "thinkingMedium": "#7a97a1",

@@ -11,11 +11,11 @@ function overrides(p) {
   const pink = dark ? '#dc9ba1' : '#c2185b';
   const orange = dark ? '#d99f57' : '#a4560a';
   const indigo = dark ? '#95a2c9' : '#1b4b8f';
-  const surface = dark ? '#282828' : '#ededed';
-  const surfaceHover = dark ? '#333333' : '#e6e6e6';
-  const sidebar = dark ? '#181818' : '#ededed';
-  const selection = dark ? '#504945' : '#cce4ff';
-  const rateEmpty = dark ? '#444444' : '#d4d4d4';
+  const surface = dark ? '#282c27' : '#efede6';
+  const surfaceHover = dark ? '#2f342e' : '#e4e1d8';
+  const sidebar = dark ? '#1e211e' : '#efede6';
+  const selection = dark ? '#3e4f3b' : '#dce5da';
+  const rateEmpty = dark ? '#3f473f' : '#d8d5ca';
   const professionalBlue = dark ? '#95a2c9' : p.modified;
 
   const rainbow = {

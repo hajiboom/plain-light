@@ -128,14 +128,14 @@
     <key>scope</key><string>markup.inserted, diff.inserted</string>
     <key>settings</key><dict>
       <key>foreground</key><string>#1a7f37</string>
-      <key>background</key><string>#e8eee6</string>
+      <key>background</key><string>#e9efe1</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.deleted, diff.deleted</string>
     <key>settings</key><dict>
       <key>foreground</key><string>#b31d28</string>
-      <key>background</key><string>#f7e5e4</string>
+      <key>background</key><string>#f7e4e0</string>
     </dict>
   </dict>
   </array>

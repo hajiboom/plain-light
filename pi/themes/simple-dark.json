@@ -3,12 +3,12 @@
   "name": "simple-dark",
   "appearance": "dark",
   "vars": {
-    "bg": "#181818",
-    "surface": "#282828",
+    "bg": "#1e211e",
+    "surface": "#282c27",
     "text": "#c6c6c6",
     "muted": "#a6a6a6",
     "dim": "#6b6b6b",
-    "comment": "#8d8266",
+    "comment": "#9b9078",
     "keyword": "#d8bd55",
     "string": "#d47784",
     "type": "#7fb757",
@@ -16,13 +16,13 @@
     "preproc": "#cc8566",
     "amber": "#d99f57",
     "red": "#e35d64",
-    "selection": "#504945"
+    "selection": "#3e4f3b"
   },
   "colors": {
     "accent": "keyword",
     "border": "selection",
     "borderAccent": "keyword",
-    "borderMuted": "#444444",
+    "borderMuted": "#3f473f",
     "success": "type",
     "error": "red",
     "warning": "amber",
@@ -31,7 +31,7 @@
     "text": "text",
     "thinkingText": "muted",
     "selectedBg": "selection",
-    "scrollbarTrack": "#282828",
+    "scrollbarTrack": "#282c27",
     "scrollbarThumb": "selection",
     "searchMatchBg": "#4a3c18",
     "searchMatchText": "#dfe0ea",
@@ -39,7 +39,7 @@
 
     "userMessageBg": "surface",
     "userMessageText": "text",
-    "customMessageBg": "#2e2d2c",
+    "customMessageBg": "#333a33",
     "customMessageText": "text",
     "customMessageLabel": "func",
 

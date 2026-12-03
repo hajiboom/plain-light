@@ -77,22 +77,22 @@ const NEUTRAL = {
     200: '#c6c6c6',
     300: '#a6a6a6',
     400: '#6b6b6b',
-    500: '#444444',
-    600: '#333333',
-    700: '#282828',
-    800: '#181818',
-    900: '#101010',
+    500: '#3f473f',
+    600: '#2f342e',
+    700: '#282c27',
+    800: '#1e211e',
+    900: '#171a17',
   },
   light: {
     100: '#1a1a1a',
     200: '#1a1a1a',
     300: '#6e6e6e',
     400: '#9e9e9e',
-    500: '#d4d4d4',
-    600: '#e6e6e6',
-    700: '#ededed',
-    800: '#f5f5f5',
-    900: '#f5f5f5',
+    500: '#d8d5ca',
+    600: '#e6e3da',
+    700: '#efede6',
+    800: '#f5f3ed',
+    900: '#f5f3ed',
   },
 };
 
@@ -184,16 +184,16 @@ function markdownTokens(p) {
 function feedbackBackgrounds(mode) {
   return mode === 'dark'
     ? {
-        error: '#2b1a1c',
-        warning: '#2b2418',
-        success: '#1e2a1a',
-        info: '#1f252e',
+        error: '#2b1f1f',
+        warning: '#2b2820',
+        success: '#212b1f',
+        info: '#1f2825',
       }
     : {
-        error: '#f7e5e4',
-        warning: '#f6ecde',
-        success: '#e8eee6',
-        info: '#e6ecf2',
+        error: '#f7e4e0',
+        warning: '#f6ebd8',
+        success: '#e9efe1',
+        info: '#e3ebea',
       };
 }
 
@@ -331,10 +331,10 @@ function modeOverrides(p) {
       },
     },
     border: {
-      base: dark ? '$hue.neutral.500' : '#d4d4d4',
+      base: dark ? '$hue.neutral.500' : '#d8d5ca',
     },
     scrollbar: {
-      base: dark ? '#504945' : '#c0c0c0',
+      base: dark ? '#3e4f3b' : '#bdb7a7',
     },
     diff: diffTokens(p),
     syntax: syntaxTokens(p),

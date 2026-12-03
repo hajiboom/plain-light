@@ -4,6 +4,17 @@ All notable changes to the "julia" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.2.8] - 2026-11-16
+### 背景族换成 Proof Theme 的暖纸 / 苔绿
+- 反编译 `proof-theme-0.1.0.vsix`（`ports/vscode/proof-light|dark-color-theme.json`）后取它的中性底色族，替换掉原来的纯灰阶
+- 浅色：编辑区 `#f5f5f5` → `#f5f3ed`（暖纸），界面 `#ededed` → `#efede6`，浮层 `#fafafa` → `#faf9f5`，标签栏 `#ebebeb` → `#eae8e0`，活动栏 `#e7e7e7` → `#e8e6de`，行高亮 `#ededed` → `#efede6`，边框 `#dcdcdc` → `#e0ddd4` / `#d4d4d4` → `#d8d5ca`，缩进参考线 `#e6e6e6` → `#e6e3da`
+- 暗色：编辑区 `#181818` → `#1e211e`（苔绿炭黑），状态栏 `#141414` → `#171a17`，面板 `#151515` → `#191c19`，浮层 `#282828` → `#282c27`，非激活标签 `#1c1c1c` → `#232620`，边框 `#444444` → `#3f473f`
+- 选区换成苔绿：浅色 `#cce4ff`（浅蓝）→ `#dce5da`，暗色 `#504945`（暖褐）→ `#3e4f3b`；暗色选区对比从 2.0 收到 1.9，仍清晰可辨
+- 藏蓝标题栏、终端底色（跟随编辑区）、语法配色不变，只重算受影响的部分：暗色注释随新底 `#8d8266` → `#9b9078`（4.27 → 5.15:1，新底色下原值跌破 AA），暗色非激活标签前景透明度 50% → 85%（4.24 → 6.0:1）
+- 重新生成 Zed（4 套）、OpenCode、Codex CLI、Claude Code、Pi；diff 底色同步改为暖色/苔绿系
+- 校验：两套主题所有语法色在新底色上仍 ≥4.5:1（浅 4.57–15.7、暗 4.66–9.5），ΔE 分布不变
+- bump: package.json 1.2.8、zed-extension 0.2.8
+
 ## [1.2.7] - 2026-11-16
 ### 注释改用无彩色暖灰，与代码彻底分开
 - 问题：注释原本是 vim 蓝的降饱和版（浅 `#4b6577` / 暗 `#7893a5`），而函数/属性/键名占着青蓝族（`#0b6a78` / `#5cb0bc`），两者色相只差十几度、亮度几乎相同——按 CIE76 计算 ΔE 仅 15.0（浅）/ 18.7（暗），代码量大且注释混排时确实难分辨

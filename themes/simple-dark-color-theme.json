@@ -6,74 +6,74 @@
 
   // ============================================================
   // 调色板：Tsoding Gruber Darker 的底色 + Linux vim 的语义映射
-  //   bg        #181818   编辑区 / 侧栏底色（标题栏为藏蓝）
+  //   bg        #1e211e   编辑区 / 侧栏底色（标题栏为藏蓝）
   //   fg        #c6c6c6   正文（10.4:1）
-  //   comment   #8d8266   注释（暖灰，无彩色，斜体，4.67:1）
+  //   comment   #9b9078   注释（暖灰，无彩色，斜体，4.67:1）
   //   yellow    #d8bd55   关键字（vim 黄，峰值亮度 0.52）
   //   rose      #d47784   字符串（vim 红，5.73:1）
   //   green     #7fb757   类型 / 类名（vim 绿，7.45:1）
   //   cyan      #5cb0bc   函数 / 属性 / 链接（vim 青，7.10:1）
   //   rust      #cc8566   预处理 / 转义 / 正则（铁锈红，6.02:1）
   //   body      #c6c6c6   数字 / 常量 / 变量 / 运算符（不着色）
-  //   sel       #504945   选区 / 选中项
+  //   sel       #3e4f3b   选区 / 选中项
   // ============================================================
   "colors": {
     "foreground": "#b1a69f",
     "focusBorder": "#d8bd55",
-    "selection.background": "#504945",
+    "selection.background": "#3e4f3b",
     "widget.shadow": "#000000a0",
-    // 焦点/图标色：Gruber 灰 #504945 在 #181818 上只有 2.01:1，图标不可见
+    // 焦点/图标色：Gruber 灰 #3e4f3b 在 #1e211e 上只有 2.01:1，图标不可见
     "icon.foreground": "#a6a6a6",
-    "contrastBorder": "#444444",
+    "contrastBorder": "#3f473f",
 
     // ---- 活动栏 ----
     "activityBar.foreground": "#d8bd55",
-    "activityBar.background": "#181818",
+    "activityBar.background": "#1e211e",
     "activityBar.inactiveForeground": "#8c8c8c",
-    "activityBar.border": "#181818",
-    "activityBar.activeBackground": "#181818",
+    "activityBar.border": "#1e211e",
+    "activityBar.activeBackground": "#1e211e",
     "activityBar.activeBorder": "#d8bd55",
     "activityBarBadge.foreground": "#d8bd55",
-    "activityBarBadge.background": "#504945",
+    "activityBarBadge.background": "#3e4f3b",
 
     // ---- 侧边栏 ----
-    "sideBar.background": "#181818",
+    "sideBar.background": "#1e211e",
     "sideBar.foreground": "#bfbfbf",
-    "sideBar.border": "#80808059",
-    "sideBar.dropBackground": "#1d1c1c",
+    "sideBar.border": "#8a918a59",
+    "sideBar.dropBackground": "#232620",
     "sideBarTitle.foreground": "#bbbbbb",
-    "sideBarSectionHeader.background": "#181818",
+    "sideBarSectionHeader.background": "#1e211e",
     "sideBarSectionHeader.foreground": "#bfbfbf",
-    "sideBarSectionHeader.border": "#504945",
+    "sideBarSectionHeader.border": "#3e4f3b",
 
     // ---- 列表 / 树 ----
-    "list.activeSelectionBackground": "#2e2d2c",
+    "list.activeSelectionBackground": "#333a33",
     "list.activeSelectionForeground": "#e8e8e8",
-    "list.inactiveSelectionBackground": "#2e2d2c",
+    "list.inactiveSelectionBackground": "#333a33",
     "list.inactiveSelectionForeground": "#bfbfbf",
-    "list.focusBackground": "#504945",
+    "list.focusBackground": "#3e4f3b",
     "list.focusForeground": "#bfbfbf",
-    "list.hoverBackground": "#1f1e1e",
+    "list.hoverBackground": "#262a25",
     "list.hoverForeground": "#bfbfbf",
     "list.highlightForeground": "#d8bd55",
-    "list.dropBackground": "#1d1c1c",
-    "listFilterWidget.background": "#181818",
+    "list.dropBackground": "#232620",
+    "listFilterWidget.background": "#1e211e",
     "listFilterWidget.outline": "#bfbfbf",
     "listFilterWidget.noMatchesOutline": "#be1100",
-    "tree.indentGuidesStroke": "#504945",
+    "tree.indentGuidesStroke": "#3e4f3b",
 
     // ---- 状态栏 ----
-    "statusBar.background": "#141414",
+    "statusBar.background": "#171a17",
     "statusBar.foreground": "#e8e8e8",
-    "statusBar.border": "#181818",
+    "statusBar.border": "#1e211e",
     "statusBar.focusBorder": "#d8bd55",
-    "statusBar.noFolderBackground": "#141414",
+    "statusBar.noFolderBackground": "#171a17",
     "statusBar.noFolderForeground": "#e8e8e8",
     "statusBar.debuggingBackground": "#881111",
     "statusBar.debuggingForeground": "#ffffff",
-    "statusBarItem.hoverBackground": "#504945",
+    "statusBarItem.hoverBackground": "#3e4f3b",
     "statusBarItem.activeBackground": "#e8e8e825",
-    "statusBarItem.remoteBackground": "#141414",
+    "statusBarItem.remoteBackground": "#171a17",
     "statusBarItem.remoteForeground": "#e8e8e8",
 
     // ---- 标题栏 / 菜单栏：仅顶部保留标志性 go.dev 藏蓝 ----
@@ -86,41 +86,41 @@
     "menubar.selectionBackground": "#e8e8e81a",
 
     // ---- 命令中心 ----
-    "commandCenter.background": "#181818",
+    "commandCenter.background": "#1e211e",
     "commandCenter.foreground": "#bfbfbf",
-    "commandCenter.activeBackground": "#282828",
+    "commandCenter.activeBackground": "#282c27",
     "commandCenter.activeForeground": "#d8bd55",
     "commandCenter.inactiveForeground": "#a6a6a6",
-    "commandCenter.border": "#504945",
-    "commandCenter.inactiveBorder": "#504945",
+    "commandCenter.border": "#3e4f3b",
+    "commandCenter.inactiveBorder": "#3e4f3b",
 
     // ---- 菜单 ----
     "menu.foreground": "#bfbfbf",
-    "menu.background": "#282828",
+    "menu.background": "#282c27",
     "menu.selectionForeground": "#e8e8e8",
-    "menu.selectionBackground": "#504945",
+    "menu.selectionBackground": "#3e4f3b",
     "menu.selectionBorder": "#00000000",
     "menu.separatorBackground": "#bbbbbb",
     "menu.border": "#00000085",
 
     // ---- 按钮 / 输入框 / 下拉 ----
-    "button.background": "#504945",
+    "button.background": "#3e4f3b",
     "button.foreground": "#ffffff",
-    "button.hoverBackground": "#685a52",
+    "button.hoverBackground": "#4a554a",
     "button.secondaryForeground": "#ffffff",
-    "button.secondaryBackground": "#504945",
-    "button.secondaryHoverBackground": "#685a52",
-    "input.background": "#181818",
+    "button.secondaryBackground": "#3e4f3b",
+    "button.secondaryHoverBackground": "#4a554a",
+    "input.background": "#1e211e",
     "input.foreground": "#bfbfbf",
     "input.border": "#00000000",
     "input.placeholderForeground": "#a6a6a6",
-    "inputOption.activeBackground": "#504945",
+    "inputOption.activeBackground": "#3e4f3b",
     "inputOption.activeBorder": "#007acc00",
     "inputOption.activeForeground": "#e8e8e8",
-    "dropdown.background": "#181818",
+    "dropdown.background": "#1e211e",
     "dropdown.foreground": "#bfbfbf",
     "dropdown.border": "#00000000",
-    "checkbox.background": "#181818",
+    "checkbox.background": "#1e211e",
     "checkbox.foreground": "#bfbfbf",
     "checkbox.border": "#00000000",
     "textLink.foreground": "#5cb0bc",
@@ -131,38 +131,38 @@
     "badge.foreground": "#ffffff",
 
     // ---- 编辑器：底色与正文 ----
-    "editor.background": "#181818",
+    "editor.background": "#1e211e",
     "editor.foreground": "#c6c6c6",
     "editorLineNumber.foreground": "#9a9a9a",
     "editorLineNumber.activeForeground": "#d8bd55",
     "editorCursor.foreground": "#d8bd55",
     "editorCursor.background": "#000000",
-    "editor.selectionBackground": "#504945",
+    "editor.selectionBackground": "#3e4f3b",
     "editor.inactiveSelectionBackground": "#3a3d41",
     "editor.selectionHighlightBackground": "#add6ff26",
-    "editor.selectionHighlightBorder": "#504945",
+    "editor.selectionHighlightBorder": "#3e4f3b",
     "editor.wordHighlightBackground": "#575757b8",
     "editor.wordHighlightStrongBackground": "#004972b8",
-    "editor.wordHighlightBorder": "#504945",
+    "editor.wordHighlightBorder": "#3e4f3b",
     "editor.hoverHighlightBackground": "#264f7840",
     "editor.lineHighlightBackground": "#e8e8e80a",
-    "editor.lineHighlightBorder": "#282828",
+    "editor.lineHighlightBorder": "#282c27",
     "editorWhitespace.foreground": "#e3e4e229",
     "editorIndentGuide.background1": "#404040",
     "editorIndentGuide.activeBackground1": "#707070",
     "editorRuler.foreground": "#5a5a5a",
-    "editorBracketMatch.background": "#504945",
-    "editorBracketMatch.border": "#504945",
+    "editorBracketMatch.background": "#3e4f3b",
+    "editorBracketMatch.border": "#3e4f3b",
     "editor.foldBackground": "#3d3734",
     "editorLink.activeForeground": "#5cb0bc",
-    "editorGutter.background": "#181818",
+    "editorGutter.background": "#1e211e",
     "editorGutter.foldingControlForeground": "#c5c5c5",
     "editorCodeLens.foreground": "#999999",
 
     // ---- 查找 / 替换 ----
-    "editor.findMatchBackground": "#504945",
+    "editor.findMatchBackground": "#3e4f3b",
     "editor.findMatchBorder": "#74879f",
-    "editor.findMatchHighlightBackground": "#504945",
+    "editor.findMatchHighlightBackground": "#3e4f3b",
     "editor.findMatchHighlightBorder": "#e8e8e800",
     "editor.findRangeHighlightBackground": "#413b38",
     "editor.findRangeHighlightBorder": "#e8e8e800",
@@ -203,16 +203,16 @@
     // ---- 缩略图 / 概览标尺 ----
     "editorOverviewRuler.background": "#25252500",
     "editorOverviewRuler.border": "#7f7f7f4d",
-    "minimap.background": "#181818",
-    "minimap.findMatchHighlight": "#504945",
-    "minimap.selectionHighlight": "#504945",
+    "minimap.background": "#1e211e",
+    "minimap.findMatchHighlight": "#3e4f3b",
+    "minimap.selectionHighlight": "#3e4f3b",
     "minimap.errorHighlight": "#e35d64",
     "minimap.warningHighlight": "#d99f57",
 
     // ---- Diff ----
     "diffEditor.insertedTextBackground": "#9bb95533",
     "diffEditor.removedTextBackground": "#ff000033",
-    "diffEditor.border": "#444444",
+    "diffEditor.border": "#3f473f",
 
     // ---- 合并冲突 ----
     "merge.currentHeaderBackground": "#367366",
@@ -220,39 +220,39 @@
     "merge.incomingHeaderBackground": "#395f8f",
     "merge.incomingContentBackground": "#28384b",
     "merge.commonHeaderBackground": "#383838",
-    "merge.commonContentBackground": "#282828",
+    "merge.commonContentBackground": "#282c27",
 
     // ---- 标签页 / 编辑组 ----
-    "editorGroup.border": "#444444",
-    "editorGroup.emptyBackground": "#181818",
-    "editorGroupHeader.tabsBackground": "#181818",
-    "editorGroupHeader.tabsBorder": "#181818",
-    "tab.activeBackground": "#181818",
+    "editorGroup.border": "#3f473f",
+    "editorGroup.emptyBackground": "#1e211e",
+    "editorGroupHeader.tabsBackground": "#1e211e",
+    "editorGroupHeader.tabsBorder": "#1e211e",
+    "tab.activeBackground": "#1e211e",
     "tab.activeForeground": "#e8e8e8",
     "tab.activeBorder": "#d8bd55",
     "tab.activeBorderTop": "#00000000",
-    "tab.inactiveBackground": "#1c1c1c",
-    "tab.inactiveForeground": "#e8e8e880",
+    "tab.inactiveBackground": "#232620",
+    "tab.inactiveForeground": "#e8e8e8d9",
     "tab.border": "#252526",
-    "tab.unfocusedActiveBorderTop": "#504945",
+    "tab.unfocusedActiveBorderTop": "#3e4f3b",
 
     // ---- 面包屑 ----
-    "breadcrumb.background": "#181818",
+    "breadcrumb.background": "#1e211e",
     "breadcrumb.foreground": "#bfbfbfcc",
     "breadcrumb.focusForeground": "#e0e0e0",
     "breadcrumb.activeSelectionForeground": "#e0e0e0",
 
     // ---- 面板 / 终端 ----
-    "panel.background": "#151515",
-    "panel.border": "#80808059",
-    "panelSection.border": "#80808059",
+    "panel.background": "#191c19",
+    "panel.border": "#8a918a59",
+    "panelSection.border": "#8a918a59",
     "panelTitle.activeBorder": "#d8bd55",
     "panelTitle.activeForeground": "#d8bd55",
     "panelTitle.inactiveForeground": "#e7e7e799",
-    "terminal.background": "#181818",
+    "terminal.background": "#1e211e",
     "terminal.foreground": "#c6c6c6",
-    "terminal.border": "#80808059",
-    "terminal.selectionBackground": "#50494585",
+    "terminal.border": "#8a918a59",
+    "terminal.selectionBackground": "#3e4f3b85",
     "terminalCursor.foreground": "#d8bd55",
     "terminalCursor.background": "#000000",
     "terminal.ansiBlack": "#484848",
@@ -274,45 +274,45 @@
 
     // ---- 通知 ----
     "notifications.foreground": "#bfbfbf",
-    "notifications.background": "#181818",
-    "notifications.border": "#504945",
-    "notificationToast.border": "#504945",
+    "notifications.background": "#1e211e",
+    "notifications.border": "#3e4f3b",
+    "notificationToast.border": "#3e4f3b",
     "notificationCenter.border": "#474747",
     "notificationCenterHeader.foreground": "#bfbfbf",
-    "notificationCenterHeader.background": "#504945",
+    "notificationCenterHeader.background": "#3e4f3b",
     "notificationsErrorIcon.foreground": "#e35d64",
     "notificationsWarningIcon.foreground": "#d99f57",
     "notificationsInfoIcon.foreground": "#5cb0bc",
 
     // ---- 浮层 / 补全 / 悬停 ----
     "editorWidget.foreground": "#bfbfbf",
-    "editorWidget.background": "#282828",
-    "editorWidget.border": "#504945",
-    "editorWidget.resizeBorder": "#504945",
-    "editorSuggestWidget.background": "#282828",
-    "editorSuggestWidget.border": "#504945",
+    "editorWidget.background": "#282c27",
+    "editorWidget.border": "#3e4f3b",
+    "editorWidget.resizeBorder": "#3e4f3b",
+    "editorSuggestWidget.background": "#282c27",
+    "editorSuggestWidget.border": "#3e4f3b",
     "editorSuggestWidget.foreground": "#c6c6c6",
     "editorSuggestWidget.highlightForeground": "#d8bd55",
-    "editorSuggestWidget.selectedBackground": "#504945",
+    "editorSuggestWidget.selectedBackground": "#3e4f3b",
     "editorHoverWidget.foreground": "#bfbfbf",
-    "editorHoverWidget.background": "#282828",
-    "editorHoverWidget.border": "#504945",
+    "editorHoverWidget.background": "#282c27",
+    "editorHoverWidget.border": "#3e4f3b",
     "editorMarkerNavigation.background": "#1d1b1a",
     "editorMarkerNavigationError.background": "#b87d71",
     "editorMarkerNavigationWarning.background": "#d99f57",
     "editorMarkerNavigationInfo.background": "#7fb757",
 
     // ---- Peek View ----
-    "peekView.border": "#504945",
-    "peekViewEditor.background": "#181818",
-    "peekViewEditorGutter.background": "#181818",
+    "peekView.border": "#3e4f3b",
+    "peekViewEditor.background": "#1e211e",
+    "peekViewEditorGutter.background": "#1e211e",
     "peekViewEditor.matchHighlightBackground": "#ff8f0099",
     "peekViewEditor.matchHighlightBorder": "#ee931e",
-    "peekViewResult.background": "#282828",
+    "peekViewResult.background": "#282c27",
     "peekViewResult.fileForeground": "#e8e8e8",
     "peekViewResult.lineForeground": "#bbbbbb",
     "peekViewResult.matchHighlightBackground": "#ea5c004d",
-    "peekViewResult.selectionBackground": "#504945",
+    "peekViewResult.selectionBackground": "#3e4f3b",
     "peekViewResult.selectionForeground": "#e8e8e8",
     "peekViewTitle.background": "#1e1e1e",
     "peekViewTitleDescription.foreground": "#bfbfbfb3",
@@ -325,10 +325,10 @@
     "scrollbarSlider.activeBackground": "#bfbfbf66",
 
     // ---- 调试 ----
-    "debugToolBar.background": "#181818",
-    "debugToolBar.border": "#181818",
-    "debugExceptionWidget.background": "#181818",
-    "debugExceptionWidget.border": "#181818",
+    "debugToolBar.background": "#1e211e",
+    "debugToolBar.border": "#1e211e",
+    "debugExceptionWidget.background": "#1e211e",
+    "debugExceptionWidget.border": "#1e211e",
 
     // ---- 设置页 ----
     "settings.headerForeground": "#e1dad5",
@@ -336,15 +336,15 @@
     "walkThrough.embeddedEditorBackground": "#00000050",
 
     // ---- 内嵌聊天 / Chat ----
-    "inlineChat.background": "#282828",
+    "inlineChat.background": "#282c27",
     "inlineChat.foreground": "#c6c6c6",
-    "inlineChat.border": "#504945",
-    "inlineChatInput.background": "#181818",
-    "inlineChatInput.border": "#504945",
+    "inlineChat.border": "#3e4f3b",
+    "inlineChatInput.background": "#1e211e",
+    "inlineChatInput.border": "#3e4f3b",
     "inlineChatInput.focusBorder": "#d8bd55",
-    "chat.requestBackground": "#1c1c1c",
-    "chat.requestBorder": "#504945",
-    "chat.slashCommandBackground": "#504945",
+    "chat.requestBackground": "#232620",
+    "chat.requestBorder": "#3e4f3b",
+    "chat.slashCommandBackground": "#3e4f3b",
     "chat.slashCommandForeground": "#d8bd55",
     "chat.editedFileForeground": "#d6b98d"
   },
@@ -353,7 +353,7 @@
   // semanticTokenColors：让 TS / Go / Rust 等走语义高亮时
   // 与下面的 tokenColors 保持同一套配色（vim 语义）
   "semanticTokenColors": {
-    "comment": "#8d8266",
+    "comment": "#9b9078",
     "keyword": "#d8bd55",
     "modifier": "#d8bd55",
     "string": "#d47784",
@@ -384,7 +384,7 @@
 
   // ============================================================
   // tokenColors：Gruber 底色 + vim 语义
-  //   注释 #8d8266 / 关键字 #d8bd55 / 字符串 #d47784
+  //   注释 #9b9078 / 关键字 #d8bd55 / 字符串 #d47784
   //   类型 #7fb757 / 函数·属性 #5cb0bc / 预处理·转义 #cc8566
   //   数字·常量·变量·运算符 #c6c6c6（不着色）
   // ============================================================
@@ -394,14 +394,14 @@
       "scope": [
         "comment", "punctuation.definition.comment"
       ],
-      "settings": { "foreground": "#8d8266", "fontStyle": "italic" }
+      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
     },
     {
       "name": "Comment Documentation",
       "scope": [
         "comment.block.documentation", "comment.line.documentation"
       ],
-      "settings": { "foreground": "#8d8266", "fontStyle": "italic" }
+      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
     },
     {
       "name": "Keyword",
@@ -611,7 +611,7 @@
       "scope": [
         "markup.italic", "punctuation.definition.italic"
       ],
-      "settings": { "foreground": "#8d8266", "fontStyle": "italic" }
+      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
     },
     {
       "name": "Markdown Link",
@@ -632,7 +632,7 @@
       "scope": [
         "markup.quote"
       ],
-      "settings": { "foreground": "#8d8266", "fontStyle": "italic" }
+      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
     },
     {
       "name": "Markdown List",
