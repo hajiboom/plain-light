@@ -11,15 +11,15 @@ function overrides(p) {
   const pink = dark ? '#dc9ba1' : '#c2185b';
   const orange = dark ? '#d99f57' : '#a4560a';
   const indigo = dark ? '#95a2c9' : '#1b4b8f';
-  const surface = dark ? '#282c27' : '#efede6';
-  const surfaceHover = dark ? '#2f342e' : '#e4e1d8';
-  const sidebar = dark ? '#1e211e' : '#efede6';
-  const selection = dark ? '#3e4f3b' : '#dce5da';
-  const rateEmpty = dark ? '#3f473f' : '#d8d5ca';
+  const surface = dark ? '#282c27' : '#EEEEE9';
+  const surfaceHover = dark ? '#2f342e' : '#E3E3DD';
+  const sidebar = dark ? '#1e211e' : '#EEEEE9';
+  const selection = dark ? '#3e4f3b' : '#DEE8F2';
+  const rateEmpty = dark ? '#3f473f' : '#C7C7C0';
   const professionalBlue = dark ? '#95a2c9' : p.modified;
 
   const rainbow = {
-    red: dark ? '#e35d64' : '#b31d28',
+    red: dark ? '#e35d64' : '#B3261E',
     orange,
     yellow: dark ? '#d8bd55' : '#8a6100',
     green: dark ? '#7fb757' : '#1a7f37',
@@ -96,7 +96,7 @@ function overrides(p) {
     rate_limit_fill: accent,
     rate_limit_empty: rateEmpty,
     briefLabelYou: accent,
-    briefLabelClaude: dark ? '#5cb0bc' : '#0b6a78',
+    briefLabelClaude: dark ? '#5cb0bc' : '#246B78',
 
     // Mascot
     clawd_body: dark ? '#c18132' : '#8a6100',

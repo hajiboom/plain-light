@@ -4,64 +4,64 @@
   "type": "light",
   "colors": {
     // ============================================================
-    // 全局基调：暖白 (#f5f3ed) + 深灰字 (#1A1A1A)
+    // 全局基调：暖白 (#F8F8F5) + 深灰字 (#1D1E1B)
     // 取自 Windows Terminal "Warm Light"：靠降对比度而非纯白/纯黑，
     // 减轻散光带来的光晕（halation）与边缘发虚
     // 标题栏保留 go.dev 藏蓝 (#007894)
     // ============================================================
-    "contrastBorder": "#d8d5ca",
+    "contrastBorder": "#C7C7C0",
     "focusBorder": "#007894",
     "widget.shadow": "#00000010",
 
     // ---- 编辑器核心：暖白底，深灰字 ----
-    "editor.background": "#f5f3ed",
-    "editor.foreground": "#1a1a1a",
-    "editorLineNumber.foreground": "#9e9e9e",
+    "editor.background": "#F8F8F5",
+    "editor.foreground": "#1D1E1B",
+    "editorLineNumber.foreground": "#B5B5AF",
     "editorLineNumber.activeForeground": "#007894",
-    "editor.lineHighlightBackground": "#efede6",
-    "editor.selectionBackground": "#dce5da",
-    "editor.selectionHighlightBackground": "#e6e3da80",
+    "editor.lineHighlightBackground": "#F1F1EB",
+    "editor.selectionBackground": "#DEE8F2",
+    "editor.selectionHighlightBackground": "#E3E3DD80",
     "editorCursor.foreground": "#007894",
-    "editorWhitespace.foreground": "#e0ddd4",
-    "editorIndentGuide.background1": "#e6e3da",
-    "editorIndentGuide.activeBackground1": "#b7b2a4",
-    "editorRuler.foreground": "#e3e0d7",
-    "editorBracketMatch.background": "#eae7dd",
+    "editorWhitespace.foreground": "#D4D4CE",
+    "editorIndentGuide.background1": "#E3E3DD",
+    "editorIndentGuide.activeBackground1": "#B5B5AF",
+    "editorRuler.foreground": "#E5E5DF",
+    "editorBracketMatch.background": "#E6E6E0",
     "editorBracketMatch.border": "#007894",
     "editor.findMatchBackground": "#FDE3A7",
     "editor.findMatchHighlightBackground": "#FDE3A780",
 
     // ---- Git 变更提示 ----
-    "editorGutter.addedBackground": "#25592c",
-    "editorGutter.modifiedBackground": "#1b4b8f",
-    "editorGutter.deletedBackground": "#b31d28",
-    "minimapGutter.addedBackground": "#25592c",
-    "minimapGutter.modifiedBackground": "#1b4b8f",
-    "minimapGutter.deletedBackground": "#b31d28",
-    "editorOverviewRuler.addedForeground": "#25592c",
-    "editorOverviewRuler.modifiedForeground": "#1b4b8f",
-    "editorOverviewRuler.deletedForeground": "#b31d28",
-    "gitDecoration.addedResourceForeground": "#25592c",
-    "gitDecoration.modifiedResourceForeground": "#1b4b8f",
-    "gitDecoration.deletedResourceForeground": "#b31d28",
-    "gitDecoration.untrackedResourceForeground": "#8a6100",
+    "editorGutter.addedBackground": "#2F7D4F",
+    "editorGutter.modifiedBackground": "#22599D",
+    "editorGutter.deletedBackground": "#B3261E",
+    "minimapGutter.addedBackground": "#2F7D4F",
+    "minimapGutter.modifiedBackground": "#22599D",
+    "minimapGutter.deletedBackground": "#B3261E",
+    "editorOverviewRuler.addedForeground": "#2F7D4F",
+    "editorOverviewRuler.modifiedForeground": "#22599D",
+    "editorOverviewRuler.deletedForeground": "#B3261E",
+    "gitDecoration.addedResourceForeground": "#2F7D4F",
+    "gitDecoration.modifiedResourceForeground": "#22599D",
+    "gitDecoration.deletedResourceForeground": "#B3261E",
+    "gitDecoration.untrackedResourceForeground": "#9F9F99",
     "gitDecoration.ignoredResourceForeground": "#9e9e9e",
 
     // ---- 侧边栏：浅灰 ----
-    "sideBar.background": "#efede6",
-    "sideBar.foreground": "#1a1a1a",
-    "sideBarSectionHeader.background": "#e6e3da",
-    "sideBarSectionHeader.foreground": "#1a1a1a",
-    "sideBarTitle.foreground": "#1a1a1a",
-    "sideBar.border": "#e0ddd4",
+    "sideBar.background": "#EEEEE9",
+    "sideBar.foreground": "#1D1E1B",
+    "sideBarSectionHeader.background": "#E3E3DD",
+    "sideBarSectionHeader.foreground": "#1D1E1B",
+    "sideBarTitle.foreground": "#1D1E1B",
+    "sideBar.border": "#D4D4CE",
 
     // ---- 活动栏 ----
-    "activityBar.background": "#e8e6de",
-    "activityBar.foreground": "#1a1a1a",
+    "activityBar.background": "#E8E8E2",
+    "activityBar.foreground": "#1D1E1B",
     "activityBar.inactiveForeground": "#6e6e6e",
-    "activityBar.border": "#e0ddd4",
+    "activityBar.border": "#D4D4CE",
     "activityBar.activeBorder": "#007894",
-    "activityBar.activeBackground": "#efede6",
+    "activityBar.activeBackground": "#EEEEE9",
 
     // ========== 标题栏：保留 go.dev 藏蓝 ==========
     "titleBar.activeBackground": "#007894",
@@ -71,49 +71,49 @@
     "titleBar.border": "#006982",
 
     // ---- 命令中心（新版 VSCode 编辑器顶部） ----
-    "commandCenter.foreground": "#1a1a1a",
+    "commandCenter.foreground": "#1D1E1B",
     "commandCenter.activeForeground": "#007894",
     "commandCenter.inactiveForeground": "#6e6e6e",
-    "commandCenter.background": "#efede6",
-    "commandCenter.activeBackground": "#e6e3da",
-    "commandCenter.border": "#e0ddd4",
-    "commandCenter.inactiveBorder": "#e0ddd480",
+    "commandCenter.background": "#EEEEE9",
+    "commandCenter.activeBackground": "#E3E3DD",
+    "commandCenter.border": "#D4D4CE",
+    "commandCenter.inactiveBorder": "#D4D4CE80",
     "commandCenter.debuggingBackground": "#97640480",
 
     // ---- 菜单栏 ----
-    "menu.background": "#efede6",
-    "menu.foreground": "#1a1a1a",
-    "menu.selectionBackground": "#dce5da",
-    "menu.selectionForeground": "#1a1a1a",
-    "menu.border": "#c9c5b9",
+    "menu.background": "#EEEEE9",
+    "menu.foreground": "#1D1E1B",
+    "menu.selectionBackground": "#DEE8F2",
+    "menu.selectionForeground": "#1D1E1B",
+    "menu.border": "#C7C7C0",
 
     // ========== 底部状态栏：浅灰，藏蓝只保留在顶部标题栏 ==========
-    "statusBar.background": "#efede6",
-    "statusBar.foreground": "#1a1a1a",
-    "statusBar.border": "#e0ddd4",
+    "statusBar.background": "#EEEEE9",
+    "statusBar.foreground": "#1D1E1B",
+    "statusBar.border": "#D4D4CE",
     "statusBar.debuggingBackground": "#976404",
     "statusBar.debuggingForeground": "#ffffff",
-    "statusBar.noFolderBackground": "#efede6",
+    "statusBar.noFolderBackground": "#EEEEE9",
     "statusBar.focusBorder": "#007894",
-    "statusBarItem.remoteBackground": "#efede6",
-    "statusBarItem.remoteForeground": "#1a1a1a",
+    "statusBarItem.remoteBackground": "#EEEEE9",
+    "statusBarItem.remoteForeground": "#1D1E1B",
     "statusBarItem.warningBackground": "#976404",
     "statusBarItem.warningForeground": "#ffffff",
-    "statusBarItem.errorBackground": "#b31d28",
+    "statusBarItem.errorBackground": "#B3261E",
     "statusBarItem.errorForeground": "#ffffff",
 
     // ---- 面板 / 终端：暖白底 + 降饱和度 ANSI ----
-    "panel.background": "#efede6",
-    "panel.border": "#e0ddd4",
+    "panel.background": "#EEEEE9",
+    "panel.border": "#D4D4CE",
     "panelTitle.activeForeground": "#007894",
     "panelTitle.inactiveForeground": "#9e9e9e",
 
-    "terminal.background": "#f5f3ed",
-    "terminal.foreground": "#1a1a1a",
-    "terminal.selectionBackground": "#dce5da80",
+    "terminal.background": "#F8F8F5",
+    "terminal.foreground": "#1D1E1B",
+    "terminal.selectionBackground": "#DEE8F280",
     "terminalCursor.foreground": "#007894",
-    "terminal.ansiBlack": "#1a1a1a",
-    "terminal.ansiRed": "#b31d28",
+    "terminal.ansiBlack": "#1D1E1B",
+    "terminal.ansiRed": "#B3261E",
     "terminal.ansiGreen": "#1a7f37",
     "terminal.ansiYellow": "#8a6100",
     "terminal.ansiBlue": "#1b4f8f",
@@ -127,28 +127,28 @@
     "terminal.ansiBrightBlue": "#2c63a8",
     "terminal.ansiBrightMagenta": "#9a3fb8",
     "terminal.ansiBrightCyan": "#15707d",
-    "terminal.ansiBrightWhite": "#1a1a1a",
+    "terminal.ansiBrightWhite": "#1D1E1B",
 
     // ---- 列表 / 树 ----
-    "list.activeSelectionBackground": "#dce5da",
-    "list.activeSelectionForeground": "#1a1a1a",
-    "list.inactiveSelectionBackground": "#e6e3da",
-    "list.inactiveSelectionForeground": "#1a1a1a",
-    "list.hoverBackground": "#eae8e0",
-    "list.hoverForeground": "#1a1a1a",
-    "list.focusBackground": "#dce5da",
-    "list.focusForeground": "#1a1a1a",
+    "list.activeSelectionBackground": "#DEE8F2",
+    "list.activeSelectionForeground": "#1D1E1B",
+    "list.inactiveSelectionBackground": "#E3E3DD",
+    "list.inactiveSelectionForeground": "#1D1E1B",
+    "list.hoverBackground": "#EAEAE4",
+    "list.hoverForeground": "#1D1E1B",
+    "list.focusBackground": "#DEE8F2",
+    "list.focusForeground": "#1D1E1B",
     "list.highlightForeground": "#123c63",
 
     // ---- 输入框 / 下拉 ----
-    "input.background": "#faf9f5",
-    "input.foreground": "#1a1a1a",
-    "input.border": "#d8d5ca",
+    "input.background": "#FDFDFB",
+    "input.foreground": "#1D1E1B",
+    "input.border": "#C7C7C0",
     "input.placeholderForeground": "#9e9e9e",
     "inputOption.activeBorder": "#007894",
-    "dropdown.background": "#faf9f5",
-    "dropdown.foreground": "#1a1a1a",
-    "dropdown.border": "#d8d5ca",
+    "dropdown.background": "#FDFDFB",
+    "dropdown.foreground": "#1D1E1B",
+    "dropdown.border": "#C7C7C0",
 
     // ---- 按钮：保留 go 藏蓝 ----
     "button.background": "#007894",
@@ -162,75 +162,74 @@
     "scrollbarSlider.activeBackground": "#00789480",
 
     // ---- 标签栏 ----
-    "editorGroup.border": "#e0ddd4",
-    "editorGroupHeader.tabsBackground": "#eae8e0",
-    "editorGroupHeader.border": "#e0ddd4",
-    "tab.activeBackground": "#f5f3ed",
-    "tab.inactiveBackground": "#eae8e0",
-    "tab.activeForeground": "#1a1a1a",
+    "editorGroup.border": "#D4D4CE",
+    "editorGroupHeader.tabsBackground": "#EAEAE4",
+    "editorGroupHeader.border": "#D4D4CE",
+    "tab.activeBackground": "#F8F8F5",
+    "tab.inactiveBackground": "#EAEAE4",
+    "tab.activeForeground": "#1D1E1B",
     "tab.inactiveForeground": "#6e6e6e",
-    "tab.border": "#e0ddd4",
+    "tab.border": "#D4D4CE",
     "tab.activeBorder": "#007894",
     "tab.activeBorderTop": "#007894",
-    "tab.unfocusedActiveBorderTop": "#e0ddd4",
+    "tab.unfocusedActiveBorderTop": "#D4D4CE",
 
     // ---- 通知 ----
-    "notifications.background": "#faf9f5",
-    "notifications.foreground": "#1a1a1a",
+    "notifications.background": "#FDFDFB",
+    "notifications.foreground": "#1D1E1B",
     "notificationsWarningIcon.foreground": "#976404",
-    "notificationsErrorIcon.foreground": "#b31d28",
-    "notificationsInfoIcon.foreground": "#1b4b8f",
+    "notificationsErrorIcon.foreground": "#B3261E",
+    "notificationsInfoIcon.foreground": "#22599D",
 
     // ---- 浮层 / 建议框 ----
     "badge.background": "#007894",
     "badge.foreground": "#ffffff",
     "progressBar.background": "#007894",
-    "editorWidget.background": "#faf9f5",
-    "editorWidget.border": "#d8d5ca",
-    "editorSuggestWidget.background": "#faf9f5",
-    "editorSuggestWidget.border": "#d8d5ca",
-    "editorSuggestWidget.selectedBackground": "#dce5da",
-    "editorHoverWidget.background": "#faf9f5",
-    "editorHoverWidget.border": "#d8d5ca",
+    "editorWidget.background": "#FDFDFB",
+    "editorWidget.border": "#C7C7C0",
+    "editorSuggestWidget.background": "#FDFDFB",
+    "editorSuggestWidget.border": "#C7C7C0",
+    "editorSuggestWidget.selectedBackground": "#DEE8F2",
+    "editorHoverWidget.background": "#FDFDFB",
+    "editorHoverWidget.border": "#C7C7C0",
     "list.activeSelectionIconForeground": "#007894",
 
     // ---- 内联聊天 / Chat（新版 VSCode） ----
-    "inlineChat.background": "#ebe8e0",
-    "inlineChat.foreground": "#1a1a1a",
-    "inlineChat.border": "#e0ddd4",
-    "inlineChatInput.background": "#faf9f5",
-    "inlineChatInput.border": "#d8d5ca",
+    "inlineChat.background": "#F3F3ED",
+    "inlineChat.foreground": "#1D1E1B",
+    "inlineChat.border": "#D4D4CE",
+    "inlineChatInput.background": "#FDFDFB",
+    "inlineChatInput.border": "#C7C7C0",
     "inlineChatInput.focusBorder": "#007894",
-    "chat.requestBackground": "#efede6",
-    "chat.requestBorder": "#e0ddd4",
-    "chat.slashCommandBackground": "#dfe9df",
+    "chat.requestBackground": "#EEEEE9",
+    "chat.requestBorder": "#D4D4CE",
+    "chat.slashCommandBackground": "#EAEEE9",
     "chat.slashCommandForeground": "#007894",
-    "chat.editedFileForeground": "#8a6100"
+    "chat.editedFileForeground": "#9F9F99"
   },
 
   // ============================================================
-  // 代码高亮 v3：现代开源主题的语义映射（不再沿用 vim 的色相分配）
-  //   关键字 靛蓝 H240 / 字符串 绯红 H356 / 函数 钢蓝 H208 /
-  //   类型 叶绿 H128 / 数字·常量 赭石 H37 / 注释 中性灰 H0（无彩）
-  //   三层墨色：正文 15.7:1 → 代码 7.39–7.49:1 → 注释 4.80:1
-  //   色值求法：纸底 #f5f3ed 与"注释必须最浅且无彩"作为约束，
-  //   五个代码色对比度等重到 7.4±0.1（视觉重量一致，只靠色相区分），
-  //   再在语义窗口内最大化两两 ΔE —— 最终任意两色 ΔE ≥ 29.8。
-  //   暖纸底上刻意让冷色系承担高频 token（关键字/函数/类型），
-  //   暖色只留给字符串与数字/常量，避免整屏发旧。
+  // 代码高亮：LeanUI 实测配色（底色微暖化）
+  //   底色 #F8F8F5（R-B +3，比 LeanUI 原色略暖一档）、侧栏 #EEEEE9、
+  //   浮层 #FDFDFB、行号 #B5B5AF、当前行 #F1F1EB、选区 #DEE8F2
+  //   正文 #1D1E1B 15.74:1 ；操作符/标点 #2F302C
+  //   关键字/函数/标签/标题 #22599D 6.61:1
+  //   类型/常量/数字 #99334A 6.74:1
+  //   字符串/属性/键名/链接 #246B78 5.72:1
+  //   注释 #9F9F99（斜体，2.50:1）—— 比代码低 2.6 倍，
+  //   视线先落在代码上，注释只有主动看时才浮现
   // ============================================================
   "tokenColors": [
-    // ---------- 注释：中性灰 #888888（4.80:1，斜体，无彩） ----------
-    //   全主题唯一的无彩色前景：既不与任何语法色同色相，
-    //   又比代码带（7.39–7.49:1）浅一层，混排时退成底纹
-    //   （与代码最近 ΔE 29.8，与正文 ΔE 36）。
-    //   标签尖括号并入正文色，避免与注释在同一明度上撞车
+    // ---------- 注释：抹茶绿 #9F9F99（3.65:1，斜体） ----------
+    //   比关键字 7.77 / 字符串 5.63 / 类型 6.63 都浅一档，
+    //   是代码区里唯一的"低浓度"色；斜体作为第二信号。
+    //   标签尖括号并入正文色，避免与注释撞明度
     {
       "name": "Comment",
       "scope": ["comment", "punctuation.definition.comment"],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#888888"
+        "foreground": "#9F9F99"
       }
     },
 
@@ -253,21 +252,21 @@
         "keyword.interface.go", "keyword.map.go", "keyword.chan.go",
         "storage.type", "storage.modifier"
       ],
-      "settings": { "foreground": "#444498" }
+      "settings": { "foreground": "#22599D" }
     },
 
     // ---------- 预处理 / 系统指令：铁锈红（替掉 vim 的洋红） ----------
     {
       "name": "Preprocessor",
       "scope": ["meta.preprocessor", "keyword.directive", "entity.name.tag.doctype"],
-      "settings": { "foreground": "#66491b" }
+      "settings": { "foreground": "#22599D" }
     },
 
     // ---------- HTML/JSX 标签名：与关键字同族 ----------
     {
       "name": "Tags",
       "scope": ["entity.name.tag", "support.class.component"],
-      "settings": { "foreground": "#444498" }
+      "settings": { "foreground": "#22599D" }
     },
 
     // ---------- 属性名 / JSON key / YAML key：vim 青 ----------
@@ -278,28 +277,28 @@
         "support.type.property-name.json",
         "entity.name.tag.yaml"
       ],
-      "settings": { "foreground": "#23527a" }
+      "settings": { "foreground": "#246B78" }
     },
 
     // ---------- 字符串：vim 红（深砖红，非纯饱和） ----------
     {
       "name": "Strings",
       "scope": ["string", "punctuation.definition.string"],
-      "settings": { "foreground": "#8b2e35" }
+      "settings": { "foreground": "#246B78" }
     },
 
     // ---------- 转义 / 正则：铁锈红 ----------
     {
       "name": "Escape & Regexp",
       "scope": ["constant.character.escape", "string.regexp", "string.template"],
-      "settings": { "foreground": "#66491b" }
+      "settings": { "foreground": "#246B78" }
     },
 
     // ---------- 路径 / URL 等特殊字符串：vim 青 ----------
     {
       "name": "String Special",
       "scope": ["string.special", "string.other.link"],
-      "settings": { "foreground": "#23527a" }
+      "settings": { "foreground": "#246B78" }
     },
 
     // ---------- 函数名：vim 青（Identifier 族） ----------
@@ -308,7 +307,7 @@
       "scope": [
         "entity.name.function", "support.function", "variable.function"
       ],
-      "settings": { "foreground": "#23527a" }
+      "settings": { "foreground": "#22599D" }
     },
 
     // ---------- 类型 / 类名：vim 绿 ----------
@@ -318,7 +317,7 @@
         "entity.name.type", "entity.name.class", "entity.name.type.class",
         "support.type", "support.class", "entity.name.namespace"
       ],
-      "settings": { "foreground": "#25592c" }
+      "settings": { "foreground": "#99334A" }
     },
 
     // ---------- 数字 / 布尔 / 常量：正文深灰（有意不着色） ----------
@@ -328,7 +327,7 @@
         "constant.numeric", "constant.language", "constant.boolean",
         "variable.other.enummember"
       ],
-      "settings": { "foreground": "#66491b" }
+      "settings": { "foreground": "#99334A" }
     },
 
     // ---------- this / self / super：仅斜体，不换色 ----------
@@ -342,14 +341,14 @@
     {
       "name": "Invalid",
       "scope": ["invalid", "invalid.illegal"],
-      "settings": { "foreground": "#b31d28" }
+      "settings": { "foreground": "#B3261E" }
     },
 
     // ---------- Markdown ----------
     {
       "name": "Markdown Heading",
       "scope": ["markup.heading", "entity.name.section.markdown"],
-      "settings": { "foreground": "#444498", "fontStyle": "bold" }
+      "settings": { "foreground": "#22599D", "fontStyle": "bold" }
     },
     {
       "name": "Markdown Bold",
@@ -364,22 +363,22 @@
     {
       "name": "Markdown Quote",
       "scope": "markup.quote",
-      "settings": { "foreground": "#888888", "fontStyle": "italic" }
+      "settings": { "foreground": "#9F9F99", "fontStyle": "italic" }
     },
     {
       "name": "Markdown Code",
       "scope": ["markup.inline.raw", "markup.fenced_code.block"],
-      "settings": { "foreground": "#8b2e35" }
+      "settings": { "foreground": "#246B78" }
     },
     {
       "name": "Markdown List Marker",
       "scope": ["markup.list", "punctuation.definition.list.begin.markdown"],
-      "settings": { "foreground": "#444498" }
+      "settings": { "foreground": "#22599D" }
     },
     {
       "name": "Markdown Link",
       "scope": ["markup.link.url", "markup.underline.link"],
-      "settings": { "foreground": "#23527a", "fontStyle": "underline" }
+      "settings": { "foreground": "#246B78", "fontStyle": "underline" }
     }
   ]
 }

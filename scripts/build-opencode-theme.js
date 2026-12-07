@@ -88,11 +88,11 @@ const NEUTRAL = {
     200: '#1a1a1a',
     300: '#6e6e6e',
     400: '#9e9e9e',
-    500: '#d8d5ca',
-    600: '#e6e3da',
-    700: '#efede6',
-    800: '#f5f3ed',
-    900: '#f5f3ed',
+    500: '#C7C7C0',
+    600: '#E3E3DD',
+    700: '#EEEEE9',
+    800: '#F8F8F5',
+    900: '#F8F8F5',
   },
 };
 
@@ -190,10 +190,10 @@ function feedbackBackgrounds(mode) {
         info: '#1f2825',
       }
     : {
-        error: '#f7e4e0',
-        warning: '#f6ebd8',
-        success: '#e9efe1',
-        info: '#e3ebea',
+        error: '#F7E5E2',
+        warning: '#F4EBD9',
+        success: '#E9EFE3',
+        info: '#E7EEEC',
       };
 }
 
@@ -331,10 +331,10 @@ function modeOverrides(p) {
       },
     },
     border: {
-      base: dark ? '$hue.neutral.500' : '#d8d5ca',
+      base: dark ? '$hue.neutral.500' : '#C9CCD2',
     },
     scrollbar: {
-      base: dark ? '#3e4f3b' : '#bdb7a7',
+      base: dark ? '#3e4f3b' : '#C3C6CC',
     },
     diff: diffTokens(p),
     syntax: syntaxTokens(p),

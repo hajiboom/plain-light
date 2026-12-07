@@ -7,7 +7,7 @@
   <array>
   <dict>
     <key>settings</key><dict>
-      <key>foreground</key><string>#1a1a1a</string>
+      <key>foreground</key><string>#1D1E1B</string>
     </dict>
   </dict>
   <dict>
@@ -19,122 +19,122 @@
   <dict>
     <key>scope</key><string>comment, punctuation.definition.comment</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#888888</string>
+      <key>foreground</key><string>#9F9F99</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>string, punctuation.definition.string</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#8b2e35</string>
+      <key>foreground</key><string>#246B78</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>keyword, storage, keyword.control, keyword.declaration</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#444498</string>
+      <key>foreground</key><string>#22599D</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>support.type, support.class, support.variable, entity.name.type</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#25592c</string>
+      <key>foreground</key><string>#99334A</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>constant, constant.numeric, constant.language, constant.boolean</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#66491b</string>
+      <key>foreground</key><string>#99334A</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>entity.name.function, support.function, variable.function</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#23527a</string>
+      <key>foreground</key><string>#22599D</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>variable, variable.parameter, variable.other.member</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#1a1a1a</string>
+      <key>foreground</key><string>#1D1E1B</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>punctuation, keyword.operator</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#1a1a1a</string>
+      <key>foreground</key><string>#2F302C</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>invalid, invalid.illegal</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#b31d28</string>
+      <key>foreground</key><string>#B3261E</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.heading, entity.name.section.markdown</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#7a5c00</string>
+      <key>foreground</key><string>#22599D</string>
       <key>fontStyle</key><string>bold</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.bold</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#1a1a1a</string>
+      <key>foreground</key><string>#1D1E1B</string>
       <key>fontStyle</key><string>bold</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.italic</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#6b655a</string>
+      <key>foreground</key><string>#9F9F99</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.quote</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#6b655a</string>
+      <key>foreground</key><string>#9F9F99</string>
       <key>fontStyle</key><string>italic</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.inline.raw, markup.fenced_code.block</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#8b2e35</string>
+      <key>foreground</key><string>#246B78</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.link.url, markup.underline.link</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#0b6a78</string>
+      <key>foreground</key><string>#246B78</string>
       <key>fontStyle</key><string>underline</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>string.other.link.title.markdown</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#0b6a78</string>
+      <key>foreground</key><string>#246B78</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>punctuation.definition.list.markdown</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#7a5c00</string>
+      <key>foreground</key><string>#22599D</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.inserted, diff.inserted</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#1a7f37</string>
+      <key>foreground</key><string>#2F7D4F</string>
       <key>background</key><string>#e9efe1</string>
     </dict>
   </dict>
   <dict>
     <key>scope</key><string>markup.deleted, diff.deleted</string>
     <key>settings</key><dict>
-      <key>foreground</key><string>#b31d28</string>
+      <key>foreground</key><string>#B3261E</string>
       <key>background</key><string>#f7e4e0</string>
     </dict>
   </dict>

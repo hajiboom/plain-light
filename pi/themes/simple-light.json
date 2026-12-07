@@ -3,28 +3,28 @@
   "name": "simple-light",
   "appearance": "light",
   "vars": {
-    "bg": "#f5f3ed",
-    "surface": "#efede6",
-    "text": "#1a1a1a",
+    "bg": "#F8F8F5",
+    "surface": "#EEEEE9",
+    "text": "#1D1E1B",
     "muted": "#6e6e6e",
     "dim": "#9e9e9e",
     "teal": "#007894",
-    "comment": "#888888",
-    "keyword": "#444498",
-    "string": "#8b2e35",
-    "type": "#25592c",
-    "func": "#23527a",
-    "preproc": "#66491b",
+    "comment": "#9F9F99",
+    "keyword": "#22599D",
+    "string": "#246B78",
+    "type": "#99334A",
+    "func": "#22599D",
+    "preproc": "#22599D",
     "gold": "#976404",
-    "number": "#66491b",
-    "red": "#b31d28",
-    "selection": "#dce5da"
+    "number": "#99334A",
+    "red": "#B3261E",
+    "selection": "#DEE8F2"
   },
   "colors": {
     "accent": "teal",
-    "border": "#d8d5ca",
+    "border": "#C7C7C0",
     "borderAccent": "teal",
-    "borderMuted": "#e6e3da",
+    "borderMuted": "#E3E3DD",
     "success": "type",
     "error": "red",
     "warning": "gold",
@@ -38,15 +38,15 @@
     "searchMatchBg": "#fde3a7",
     "searchMatchText": "text",
 
-    "userMessageBg": "#e9f1f3",
+    "userMessageBg": "#EDF1F7",
     "userMessageText": "text",
     "customMessageBg": "surface",
     "customMessageText": "text",
     "customMessageLabel": "teal",
 
     "toolPendingBg": "surface",
-    "toolSuccessBg": "#e8eee6",
-    "toolErrorBg": "#f7e5e4",
+    "toolSuccessBg": "#EAF1EA",
+    "toolErrorBg": "#F8E9E7",
     "toolTitle": "text",
     "toolOutput": "muted",
 
@@ -55,10 +55,10 @@
     "mdLinkUrl": "dim",
     "mdCode": "string",
     "mdCodeBlock": "string",
-    "mdCodeBlockBorder": "#d8d5ca",
+    "mdCodeBlockBorder": "#C7C7C0",
     "mdQuote": "comment",
     "mdQuoteBorder": "comment",
-    "mdHr": "#d8d5ca",
+    "mdHr": "#C7C7C0",
     "mdListBullet": "keyword",
 
     "toolDiffAdded": "type",
@@ -75,7 +75,7 @@
     "syntaxOperator": "text",
     "syntaxPunctuation": "text",
 
-    "thinkingOff": "#d8d5ca",
+    "thinkingOff": "#C7C7C0",
     "thinkingMinimal": "#c8d2d6",
     "thinkingLow": "#a3b6bd",
     "thinkingMedium": "#7a97a1",
@@ -88,6 +88,6 @@
   "export": {
     "pageBg": "bg",
     "cardBg": "surface",
-    "infoBg": "#e9f1f3"
+    "infoBg": "#EDF1F7"
   }
 }
