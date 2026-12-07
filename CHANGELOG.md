@@ -4,6 +4,18 @@ All notable changes to the "julia" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.2.17] - 2026-11-16
+### 修复 VS Code Explorer 的 git 状态配色
+- 问题：资源管理器里"新文件（untracked）"和"被 .gitignore 忽略"的文件一样是灰色。根因是 1.2.14 换配色时把 `gitDecoration.untrackedResourceForeground` 一并替换成了注释绿 `#5C8A70`，之后注释两次降档（→`#8792A2`→`#9F9F99`）把它带到了灰色，与 `ignoredResourceForeground` 的 `#9e9e9e` 只差 ΔE 3.3，肉眼不可分
+- 浅色修复：新文件恢复绿色，并与"已暂存新增"拉开层次
+  - 新文件（未暂存）`#2E7D4A`（4.76:1）
+  - 已暂存新增 `#1F6B3E`（6.11:1，与未暂存 ΔE 7.4）
+  - 已修改 `#22599D`、已删除 / 冲突 `#B3261E`、被忽略 `#9e9e9e`（2.52:1，刻意最暗）
+- 补齐缺失的键：`renamedResourceForeground`(蓝)、`conflictingResourceForeground`(红)、`submoduleResourceForeground`(蓝)、`stageModified`/`stageDeleted`
+- Zed 同步：`modified` / `modified.background` / `modified.border` 早前被替换误伤成绛红，改回蓝 `#22599D`；`ignored` / `version_control.ignored` 对齐到 `#9e9e9e`
+- 暗色：补上缺失的 `renamed`/`conflicting`/`submodule`/`stage*` 键，并把 `conflicting` 的 VS Code 默认紫 `#6c6cc4`、`submodule` 的默认蓝 `#8db9e2` 换成本主题的 `#e35d64` / `#95a2c9`
+- bump: package.json 1.2.17、zed-extension 0.2.17
+
 ## [1.2.16] - 2026-11-16
 ### 注释降到 2.50:1，底色微暖一档
 - 注释：`#8792A2`（3.04:1，灰蓝）→ `#9F9F99`（**2.50:1**，暖灰）。与代码（关键字 6.61 / 类型 6.74 / 字符串 5.72）差 2.3–2.7 倍，扫读时注释退成纸纹，只有主动看时才浮现；斜体保留作为"这是注释"的结构信号

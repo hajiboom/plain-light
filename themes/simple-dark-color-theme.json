@@ -195,10 +195,10 @@
     "gitDecoration.deletedResourceForeground": "#c74e39",
     "gitDecoration.untrackedResourceForeground": "#73c991",
     "gitDecoration.ignoredResourceForeground": "#8c8c8c",
-    "gitDecoration.conflictingResourceForeground": "#6c6cc4",
+    "gitDecoration.conflictingResourceForeground": "#e35d64",
     "gitDecoration.stageModifiedResourceForeground": "#d6b98d",
     "gitDecoration.stageDeletedResourceForeground": "#c74e39",
-    "gitDecoration.submoduleResourceForeground": "#8db9e2",
+    "gitDecoration.submoduleResourceForeground": "#95a2c9",
 
     // ---- 缩略图 / 概览标尺 ----
     "editorOverviewRuler.background": "#25252500",
