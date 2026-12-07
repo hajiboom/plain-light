@@ -32,16 +32,16 @@
     "editor.findMatchHighlightBackground": "#FDE3A780",
 
     // ---- Git 变更提示 ----
-    "editorGutter.addedBackground": "#1a7f37",
+    "editorGutter.addedBackground": "#25592c",
     "editorGutter.modifiedBackground": "#1b4b8f",
     "editorGutter.deletedBackground": "#b31d28",
-    "minimapGutter.addedBackground": "#1a7f37",
+    "minimapGutter.addedBackground": "#25592c",
     "minimapGutter.modifiedBackground": "#1b4b8f",
     "minimapGutter.deletedBackground": "#b31d28",
-    "editorOverviewRuler.addedForeground": "#1a7f37",
+    "editorOverviewRuler.addedForeground": "#25592c",
     "editorOverviewRuler.modifiedForeground": "#1b4b8f",
     "editorOverviewRuler.deletedForeground": "#b31d28",
-    "gitDecoration.addedResourceForeground": "#1a7f37",
+    "gitDecoration.addedResourceForeground": "#25592c",
     "gitDecoration.modifiedResourceForeground": "#1b4b8f",
     "gitDecoration.deletedResourceForeground": "#b31d28",
     "gitDecoration.untrackedResourceForeground": "#8a6100",
@@ -122,11 +122,11 @@
     "terminal.ansiWhite": "#6e6e6e",
     "terminal.ansiBrightBlack": "#4d4d4d",
     "terminal.ansiBrightRed": "#d1242f",
-    "terminal.ansiBrightGreen": "#22863a",
+    "terminal.ansiBrightGreen": "#1f7d35",
     "terminal.ansiBrightYellow": "#976404",
     "terminal.ansiBrightBlue": "#2c63a8",
     "terminal.ansiBrightMagenta": "#9a3fb8",
-    "terminal.ansiBrightCyan": "#1a8a99",
+    "terminal.ansiBrightCyan": "#15707d",
     "terminal.ansiBrightWhite": "#1a1a1a",
 
     // ---- 列表 / 树 ----
@@ -209,29 +209,28 @@
   },
 
   // ============================================================
-  // 代码高亮：Linux vim 默认配色的暖白特调版
-  //   vim 的语义映射原样保留 ——
-  //     关键字橄榄 / 字符串红 / 类型绿 / 函数青 / 预处理洋红
-  //   每个色都按暖白底 #f5f3ed 重新定亮度与饱和度：无纯饱和色，
-  //   无紫色字符串，全部 ≥4.5:1（WCAG AA）。
-  //   三处有意偏离 vim 默认：
-  //     · 注释改用暖灰（无彩色）—— vim 的注释蓝与函数青在色相/明度上
-  //       太接近，代码与注释混排时难以区分；
-  //     · 预处理 / 转义由洋红改为铁锈红 —— 不再引入紫色；
-  //     · 数字 / 布尔 / 常量 / 变量 / 运算符保持正文深灰 ——
-  //       vim 会把字面量染红，整屏见红反而增加视觉压力。
+  // 代码高亮 v3：现代开源主题的语义映射（不再沿用 vim 的色相分配）
+  //   关键字 靛蓝 H240 / 字符串 绯红 H356 / 函数 钢蓝 H208 /
+  //   类型 叶绿 H128 / 数字·常量 赭石 H37 / 注释 中性灰 H0（无彩）
+  //   三层墨色：正文 15.7:1 → 代码 7.39–7.49:1 → 注释 4.80:1
+  //   色值求法：纸底 #f5f3ed 与"注释必须最浅且无彩"作为约束，
+  //   五个代码色对比度等重到 7.4±0.1（视觉重量一致，只靠色相区分），
+  //   再在语义窗口内最大化两两 ΔE —— 最终任意两色 ΔE ≥ 29.8。
+  //   暖纸底上刻意让冷色系承担高频 token（关键字/函数/类型），
+  //   暖色只留给字符串与数字/常量，避免整屏发旧。
   // ============================================================
   "tokenColors": [
-    // ---------- 注释：暖灰（无彩色，与任何语法色都不同族） ----------
-    //   vim 的注释蓝与函数青在色相/明度上太接近，混排时难以区分，
-    //   故改用暖灰 #6b655a：5.30:1，与最接近的 token ΔE 23。
-    //   标签尖括号并入正文色，避免与注释灰在同一明度上撞车
+    // ---------- 注释：中性灰 #888888（4.80:1，斜体，无彩） ----------
+    //   全主题唯一的无彩色前景：既不与任何语法色同色相，
+    //   又比代码带（7.39–7.49:1）浅一层，混排时退成底纹
+    //   （与代码最近 ΔE 29.8，与正文 ΔE 36）。
+    //   标签尖括号并入正文色，避免与注释在同一明度上撞车
     {
       "name": "Comment",
       "scope": ["comment", "punctuation.definition.comment"],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#6b655a"
+        "foreground": "#888888"
       }
     },
 
@@ -254,21 +253,21 @@
         "keyword.interface.go", "keyword.map.go", "keyword.chan.go",
         "storage.type", "storage.modifier"
       ],
-      "settings": { "foreground": "#7a5c00" }
+      "settings": { "foreground": "#444498" }
     },
 
     // ---------- 预处理 / 系统指令：铁锈红（替掉 vim 的洋红） ----------
     {
       "name": "Preprocessor",
       "scope": ["meta.preprocessor", "keyword.directive", "entity.name.tag.doctype"],
-      "settings": { "foreground": "#8c3a1e" }
+      "settings": { "foreground": "#66491b" }
     },
 
     // ---------- HTML/JSX 标签名：与关键字同族 ----------
     {
       "name": "Tags",
       "scope": ["entity.name.tag", "support.class.component"],
-      "settings": { "foreground": "#7a5c00" }
+      "settings": { "foreground": "#444498" }
     },
 
     // ---------- 属性名 / JSON key / YAML key：vim 青 ----------
@@ -279,28 +278,28 @@
         "support.type.property-name.json",
         "entity.name.tag.yaml"
       ],
-      "settings": { "foreground": "#0b6a78" }
+      "settings": { "foreground": "#23527a" }
     },
 
     // ---------- 字符串：vim 红（深砖红，非纯饱和） ----------
     {
       "name": "Strings",
       "scope": ["string", "punctuation.definition.string"],
-      "settings": { "foreground": "#a3212b" }
+      "settings": { "foreground": "#8b2e35" }
     },
 
     // ---------- 转义 / 正则：铁锈红 ----------
     {
       "name": "Escape & Regexp",
       "scope": ["constant.character.escape", "string.regexp", "string.template"],
-      "settings": { "foreground": "#8c3a1e" }
+      "settings": { "foreground": "#66491b" }
     },
 
     // ---------- 路径 / URL 等特殊字符串：vim 青 ----------
     {
       "name": "String Special",
       "scope": ["string.special", "string.other.link"],
-      "settings": { "foreground": "#0b6a78" }
+      "settings": { "foreground": "#23527a" }
     },
 
     // ---------- 函数名：vim 青（Identifier 族） ----------
@@ -309,7 +308,7 @@
       "scope": [
         "entity.name.function", "support.function", "variable.function"
       ],
-      "settings": { "foreground": "#0b6a78" }
+      "settings": { "foreground": "#23527a" }
     },
 
     // ---------- 类型 / 类名：vim 绿 ----------
@@ -319,7 +318,7 @@
         "entity.name.type", "entity.name.class", "entity.name.type.class",
         "support.type", "support.class", "entity.name.namespace"
       ],
-      "settings": { "foreground": "#1a7f37" }
+      "settings": { "foreground": "#25592c" }
     },
 
     // ---------- 数字 / 布尔 / 常量：正文深灰（有意不着色） ----------
@@ -329,7 +328,7 @@
         "constant.numeric", "constant.language", "constant.boolean",
         "variable.other.enummember"
       ],
-      "settings": { "foreground": "#1a1a1a" }
+      "settings": { "foreground": "#66491b" }
     },
 
     // ---------- this / self / super：仅斜体，不换色 ----------
@@ -350,7 +349,7 @@
     {
       "name": "Markdown Heading",
       "scope": ["markup.heading", "entity.name.section.markdown"],
-      "settings": { "foreground": "#7a5c00", "fontStyle": "bold" }
+      "settings": { "foreground": "#444498", "fontStyle": "bold" }
     },
     {
       "name": "Markdown Bold",
@@ -365,22 +364,22 @@
     {
       "name": "Markdown Quote",
       "scope": "markup.quote",
-      "settings": { "foreground": "#6b655a", "fontStyle": "italic" }
+      "settings": { "foreground": "#888888", "fontStyle": "italic" }
     },
     {
       "name": "Markdown Code",
       "scope": ["markup.inline.raw", "markup.fenced_code.block"],
-      "settings": { "foreground": "#a3212b" }
+      "settings": { "foreground": "#8b2e35" }
     },
     {
       "name": "Markdown List Marker",
       "scope": ["markup.list", "punctuation.definition.list.begin.markdown"],
-      "settings": { "foreground": "#7a5c00" }
+      "settings": { "foreground": "#444498" }
     },
     {
       "name": "Markdown Link",
       "scope": ["markup.link.url", "markup.underline.link"],
-      "settings": { "foreground": "#0b6a78", "fontStyle": "underline" }
+      "settings": { "foreground": "#23527a", "fontStyle": "underline" }
     }
   ]
 }

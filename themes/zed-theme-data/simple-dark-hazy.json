@@ -137,7 +137,7 @@
         "terminal.ansi.black": "#484848",
         "terminal.ansi.dim_black": "#2f342e",
         "terminal.ansi.bright_black": "#6b6b6b",
-        "terminal.ansi.red": "#d05f61",
+        "terminal.ansi.red": "#d76a6c",
         "terminal.ansi.dim_red": "#8f2b2d",
         "terminal.ansi.bright_red": "#e8707a",
         "terminal.ansi.green": "#7dbf55",
@@ -208,9 +208,9 @@
         //   数字 / 常量 / 变量 / 运算符沿用正文色，不着色。
         // ============================================================
         "syntax": {
-          "comment": { "color": "#9b9078", "font_style": "italic" },
-          "comment.doc": { "color": "#9b9078", "font_style": "italic" },
-          "comment.documentation": { "color": "#9b9078", "font_style": "italic" },
+          "comment": { "color": "#7d7568", "font_style": "italic" },
+          "comment.doc": { "color": "#7d7568", "font_style": "italic" },
+          "comment.documentation": { "color": "#7d7568", "font_style": "italic" },
           "comment.todo": { "color": "#d8bd55", "font_style": "italic" },
           "comment.error": { "color": "#e35d64", "font_style": "italic" },
           "keyword": { "color": "#d8bd55" },
@@ -276,7 +276,7 @@
           "title.document": { "color": "#d8bd55" },
           "title.introduction": { "color": "#d8bd55" },
           "title.longform": { "color": "#d8bd55" },
-          "emphasis": { "color": "#9b9078", "font_style": "italic" },
+          "emphasis": { "color": "#7d7568", "font_style": "italic" },
           "emphasis.strong": { "color": "#c6c6c6", "font_weight": 700 },
           "embedded": { "color": "#d47784" },
           "entity": { "color": "#5cb0bc" },
@@ -294,8 +294,8 @@
           "spellcheck.file": { "color": "#c6c6c6" },
           "markup.heading": { "color": "#d8bd55", "font_weight": 700 },
           "markup.bold": { "color": "#c6c6c6", "font_weight": 700 },
-          "markup.italic": { "color": "#9b9078", "font_style": "italic" },
-          "markup.quote": { "color": "#9b9078", "font_style": "italic" },
+          "markup.italic": { "color": "#7d7568", "font_style": "italic" },
+          "markup.quote": { "color": "#7d7568", "font_style": "italic" },
           "markup.code": { "color": "#d47784" },
           "markup.link": { "color": "#5cb0bc", "font_style": "underline" },
           "markup.list": { "color": "#d8bd55" }

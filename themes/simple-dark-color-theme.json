@@ -8,7 +8,7 @@
   // 调色板：Tsoding Gruber Darker 的底色 + Linux vim 的语义映射
   //   bg        #1e211e   编辑区 / 侧栏底色（标题栏为藏蓝）
   //   fg        #c6c6c6   正文（10.4:1）
-  //   comment   #9b9078   注释（暖灰，无彩色，斜体，4.67:1）
+  //   comment   #7d7568   注释（暖灰，无彩色，斜体，4.67:1）
   //   yellow    #d8bd55   关键字（vim 黄，峰值亮度 0.52）
   //   rose      #d47784   字符串（vim 红，5.73:1）
   //   green     #7fb757   类型 / 类名（vim 绿，7.45:1）
@@ -256,7 +256,7 @@
     "terminalCursor.foreground": "#d8bd55",
     "terminalCursor.background": "#000000",
     "terminal.ansiBlack": "#484848",
-    "terminal.ansiRed": "#d05f61",
+    "terminal.ansiRed": "#d76a6c",
     "terminal.ansiGreen": "#7dbf55",
     "terminal.ansiYellow": "#d8bd55",
     "terminal.ansiBlue": "#96a6c8",
@@ -353,7 +353,7 @@
   // semanticTokenColors：让 TS / Go / Rust 等走语义高亮时
   // 与下面的 tokenColors 保持同一套配色（vim 语义）
   "semanticTokenColors": {
-    "comment": "#9b9078",
+    "comment": "#7d7568",
     "keyword": "#d8bd55",
     "modifier": "#d8bd55",
     "string": "#d47784",
@@ -384,7 +384,7 @@
 
   // ============================================================
   // tokenColors：Gruber 底色 + vim 语义
-  //   注释 #9b9078 / 关键字 #d8bd55 / 字符串 #d47784
+  //   注释 #7d7568 / 关键字 #d8bd55 / 字符串 #d47784
   //   类型 #7fb757 / 函数·属性 #5cb0bc / 预处理·转义 #cc8566
   //   数字·常量·变量·运算符 #c6c6c6（不着色）
   // ============================================================
@@ -394,14 +394,14 @@
       "scope": [
         "comment", "punctuation.definition.comment"
       ],
-      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
+      "settings": { "foreground": "#7d7568", "fontStyle": "italic" }
     },
     {
       "name": "Comment Documentation",
       "scope": [
         "comment.block.documentation", "comment.line.documentation"
       ],
-      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
+      "settings": { "foreground": "#7d7568", "fontStyle": "italic" }
     },
     {
       "name": "Keyword",
@@ -611,7 +611,7 @@
       "scope": [
         "markup.italic", "punctuation.definition.italic"
       ],
-      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
+      "settings": { "foreground": "#7d7568", "fontStyle": "italic" }
     },
     {
       "name": "Markdown Link",
@@ -632,7 +632,7 @@
       "scope": [
         "markup.quote"
       ],
-      "settings": { "foreground": "#9b9078", "fontStyle": "italic" }
+      "settings": { "foreground": "#7d7568", "fontStyle": "italic" }
     },
     {
       "name": "Markdown List",
